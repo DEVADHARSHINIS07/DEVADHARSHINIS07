@@ -1,66 +1,131 @@
+# 👋 Hi, I'm Devadharshini S
+
+### 💻 Aspiring Java Full Stack Developer
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Passionate+About+Building+Web+Applications;Always+Learning+New+Technologies" />
+</p>
+
+---
+
+## 🚀 About Me
+
+🎓 **B.E. Computer Science and Engineering Student**
+
+💻 Aspiring **Java Full Stack Developer**
+
+☕ Passionate about **Java Development & Problem Solving**
+
+🧠 Practicing **Programming Logic & DSA**
+
+🌐 Interested in building **Real-World Web Applications**
+
+🚀 Always focused on **Learning • Building • Improving**
+
+---
+
 # 🛠️ Tech Stack
 
 ## 💻 Programming Languages
 
-\<p align="left">
-&#x20; \<a href="[https://www.java.com/](https://www.java.com/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="50"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.python.org/](https://www.python.org/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="50"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python" />
+</p>
 
-**Java • Python**
+**Java** — Main Programming Language
+
+**Python** — Beginner Level
 
 ---
 
 ## 🎨 Frontend Development
 
-\<p align="left">
-&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" width="50"/>
-&#x20; \</a>
-&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" width="50"/>
-&#x20; \</a>
-&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=javascript](https://skillicons.dev/icons?i=javascript)" width="50"/>
-&#x20; \</a>
-&#x20; \<a href="[https://react.dev/](https://react.dev/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" width="50"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,react" />
+</p>
 
-**HTML • CSS • JavaScript • React.js**
+**HTML5 • CSS3 • Bootstrap • JavaScript • React.js**
 
 ---
 
 ## ⚙️ Backend Development
 
-\<p align="left">   \<a href="[https://www.java.com/](https://www.java.com/)">     \<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="50"/>   \</a>   \<a href="[https://spring.io/projects/spring-boot](https://spring.io/projects/spring-boot)">     \<img src="[https://skillicons.dev/icons?i=spring](https://skillicons.dev/icons?i=spring)" width="50"/>   \</a>   \<a href="[https://hibernate.org/](https://hibernate.org/)">     \<img src="[https://skillicons.dev/icons?i=hibernate](https://skillicons.dev/icons?i=hibernate)" width="50"/>   \</a>   \<a href="[https://maven.apache.org/](https://maven.apache.org/)">     \<img src="[https://skillicons.dev/icons?i=maven](https://skillicons.dev/icons?i=maven)" width="50"/>   \</a> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven" />
+</p>
 
-**Java • Spring Boot • Spring Security • Spring Data JPA • REST API • Hibernate • JDBC**
+**Java • Spring Boot • Spring Security • Spring Data JPA • REST API • Hibernate • JDBC • Maven**
 
 ---
 
-## 🗄️ Databases
+## 🗄️ Database
 
-\<p align="left">
-&#x20; \<a href="[https://www.mysql.com/](https://www.mysql.com/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="50"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
 **MySQL**
 
 ---
 
-## 🔧 Tools & Technologies
+## 🔧 Tools & Development Environment
 
-\<p align="left">   \<a href="[https://git-scm.com/](https://git-scm.com/)">     \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="50"/>   \</a>   \<a href="[https://github.com/](https://github.com/)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="50"/>   \</a>   \<a href="[https://www.postman.com/](https://www.postman.com/)">     \<img src="[https://skillicons.dev/icons?i=postman](https://skillicons.dev/icons?i=postman)" width="50"/>   \</a>   \<a href="[https://www.docker.com/](https://www.docker.com/)">     \<img src="[https://skillicons.dev/icons?i=docker](https://skillicons.dev/icons?i=docker)" width="50"/>   \</a>   \<a href="[https://maven.apache.org/](https://maven.apache.org/)">     \<img src="[https://skillicons.dev/icons?i=maven](https://skillicons.dev/icons?i=maven)" width="50"/>   \</a>   \<a href="[https://www.jenkins.io/](https://www.jenkins.io/)">     \<img src="[https://skillicons.dev/icons?i=jenkins](https://skillicons.dev/icons?i=jenkins)" width="50"/>   \</a> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode,eclipse,idea,jenkins" />
+</p>
 
-**Git • GitHub • Postman • Docker • Maven • Jenkins**
+**Git • GitHub • Postman • Docker • VS Code • Eclipse • IntelliJ IDEA • Maven • Jenkins**
 
 ---
 
+# 🧠 Problem Solving
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Java%20Logic-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript%20Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/DSA-02569B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Problem%20Solving-8A2BE2?style=for-the-badge"/>
+</p>
+
+### 🔍 Practice Areas
+
+`Number Logic` • `String Logic` • `Array Logic` • `Patterns` • `Loops` • `Functions` • `DSA` • `Interview Problems`
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=devadharshini-s&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devadharshini-s&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+# 🎯 Career Goal
+
+> **To become a skilled Java Full Stack Developer and build scalable, secure, and user-friendly real-world applications.**
+
+---
+
+# 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/devadharshini-s">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+  💻 Code • 🧠 Learn • 🚀 Build • 📈 Improve
+</h3>
+
+<h4 align="center">
+  ⭐ Thanks for visiting my profile!
+</h4>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer"/>
+</p>
