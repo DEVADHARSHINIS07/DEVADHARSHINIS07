@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Devadharshini S
 
-### 💻 Aspiring Java Full Stack Developer
+### 💻 Aspiring Java Developer
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Passionate+About+Building+Web+Applications;Always+Learning+New+Technologies" />
