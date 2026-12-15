@@ -90,16 +90,6 @@
 ### 🔍 Practice Areas
 
 `Number Logic` • `String Logic` • `Array Logic` • `Patterns` • `Loops` • `Functions` • `DSA` • `Interview Problems`
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=devadharshini-s&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devadharshini-s&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
 ---
 
 # 🎯 Career Goal
@@ -126,6 +116,3 @@
   ⭐ Thanks for visiting my profile!
 </h4>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer"/>
-</p>
