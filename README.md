@@ -90,6 +90,7 @@
 ### 🔍 Practice Areas
 
 `Number Logic` • `String Logic` • `Array Logic` • `Patterns` • `Loops` • `Functions` • `DSA` • `Interview Problems`
+
 ---
 
 # 🎯 Career Goal
